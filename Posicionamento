@@ -1,0 +1,241 @@
+<!DOCTYPE html> <html>
+
+<head>  <meta charset="utf-8">
+
+    <title>Hoje é dia de posicionamento de CSS</title>
+
+<style>
+
+body{
+
+
+font-size:2rem;
+
+}
+
+
+/*todos os elementos em linha*/
+
+#container-flexbox-row{
+
+	display: flex;
+	flex-direction:row;
+}
+
+
+#container-flexbox-row div,
+#container-flexbox-col div{
+	width:100%;
+	height:50px;
+	background-color:red;
+
+}
+
+/*todos os elementos numa coluna*/
+#container-flexbox-col{
+
+	display: flex;
+	flex-direction: column;
+}
+
+
+#container-grid{
+	display: grid;
+	grid-template-columns:
+		100px 100px 100px 100px 100px 100px;
+	color:blue;
+
+}
+
+#container-grid div{
+	border: 1px solid #000;
+	background:#33666;
+}
+
+
+#conteiner{
+ 	background:#ccc;
+	width:960px;
+	margin:0 auto;
+	padding: 10px;
+	font-family: Nunito;
+}
+
+.texto-destaque{
+
+	font-weight:bold;
+}
+
+ul li{
+
+	list-style:none;
+	margin-bottom:5px;
+	display:inline;
+
+}
+        body {
+            background-color: #ffddbb;
+
+<!-- Essa cor é referente ao  -->cc
+        }
+
+
+@font-face {
+	font-family: "Nunito";
+	src: url("Nunito-VariableFont_wght.woff2");
+		format("woff2")
+	font-weight: bold;
+	font-style: normal;
+}
+
+
+/*Posição Absoluta*/
+
+
+#container-absolute{
+
+	background-color:rgba(238, 130, 238, 88%);
+	position:absolute;
+	top: 80px;
+	right: 1px;
+	width: 200px;
+	height: 100px;
+	border: 3px solid #73AD21;
+	color:#000;
+}
+
+
+/*Posição Estática*/
+
+
+#container-static{
+
+	background:rgba(106, 90, 206, 92&%);
+	width: 300px;
+	border: 3px solid #73AD21;
+}
+
+
+
+/*Posição Relativa*/
+
+
+#container-relative{
+
+	background:rgba(106, 90, 205, 66&%);
+	position:relative;
+	left: 30px;
+	width: 300px;
+	border: 3px solid #73AD21;
+	
+}
+
+
+    </style>
+</head>
+
+
+<body> 
+
+<h1> Flexbox Row </h1>
+
+
+<div id="container-flexbox-row">
+
+	<div>   Arklon   </div>
+	<div>    Laika  </div>
+	<div>    Cécia    </div>
+</div>
+
+
+<h1> Flexbox Col </h1>
+
+<div id="container-flexbox-col">
+
+	<div> Cecilia </div>
+	<div> Gena </div>
+	<div> Josh </div>
+</div>
+
+ 
+<h1> Grid </h1>
+
+<div id="container-grid">
+
+	<div> Chika </div>
+	<div> Jiboia </div>
+	<div> Aurum </div>
+	<div> Liz </div>
+	<div> Catrina </div>
+	<div> Jiboia </div>
+</div>
+
+<h1> Posição Absoluta do portador do Mundo </h1>
+
+<div id="container-absolute">
+
+	<div> Absolute Coral. </div>
+	
+</div>
+
+
+
+<h1> Posição Estática da aranha </h1>
+
+<div id="container-static">
+
+	<div> Static: Sibel (Natural do elemento). </div>
+	
+</div>
+
+
+
+<h1> Posição Relativa do Anjo </h1>
+
+<div id="container-relative">
+
+	<div> Static: Iris (Relativa). </div>
+	
+</div>
+
+
+
+
+
+
+	<div id="conteiner">
+	<h1> Principalmente principal </h1>
+	<p class="texto-destaque"> Eu diria algo sobre o raposo </p>
+	<ul> 
+ 		<li>Raposo é rico </li>
+		<li> Galanteador</li>
+		<li> Comerciante</li>
+		<li> Solteiro </li>
+		<li> Cabelão laranja </li>
+	</ul>	
+
+	</div>
+
+</body>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</html>
